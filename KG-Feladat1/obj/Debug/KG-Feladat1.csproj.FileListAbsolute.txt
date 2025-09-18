@@ -1,0 +1,7 @@
+C:\Users\konyag\Desktop\ikt\09.18c#\KG-Feladat1\KG-Feladat1\bin\Debug\KG-Feladat1.exe.config
+C:\Users\konyag\Desktop\ikt\09.18c#\KG-Feladat1\KG-Feladat1\bin\Debug\KG-Feladat1.exe
+C:\Users\konyag\Desktop\ikt\09.18c#\KG-Feladat1\KG-Feladat1\bin\Debug\KG-Feladat1.pdb
+C:\Users\konyag\Desktop\ikt\09.18c#\KG-Feladat1\KG-Feladat1\obj\Debug\KG-Feladat1.csproj.AssemblyReference.cache
+C:\Users\konyag\Desktop\ikt\09.18c#\KG-Feladat1\KG-Feladat1\obj\Debug\KG-Feladat1.csproj.CoreCompileInputs.cache
+C:\Users\konyag\Desktop\ikt\09.18c#\KG-Feladat1\KG-Feladat1\obj\Debug\KG-Feladat1.exe
+C:\Users\konyag\Desktop\ikt\09.18c#\KG-Feladat1\KG-Feladat1\obj\Debug\KG-Feladat1.pdb

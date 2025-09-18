@@ -169,7 +169,22 @@ namespace KG_Feladat1
 
 
 
+            //feladat8
 
+            Console.Write("Kérek egy karaktert és eldöntöm karakter vagy szám-e.: ");
+            char karakter = char.Parse(Console.ReadLine());
+            if (char.IsLetter(karakter))
+            {
+                Console.WriteLine("A karakter betű.");
+            }
+            else if (char.IsDigit(karakter))
+            {
+                Console.WriteLine("A karakter szám.");
+            }
+            else
+            {
+                Console.WriteLine("A karakter nem betű és nem szám.");
+            }
 
 
 

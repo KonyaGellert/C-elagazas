@@ -187,7 +187,17 @@ namespace KG_Feladat1
             }
 
 
-
+            //feladat9
+            Console.Write("Kérek egy jelszót és megmondom beléhetsz-e.: ");
+            string jelszo = Console.ReadLine();
+            if (jelszo == "titok123")
+            {
+                Console.WriteLine("Beléptél.");
+            }
+            else
+            {
+                Console.WriteLine("Nem léptél be.");
+            }
 
 
 

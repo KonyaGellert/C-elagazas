@@ -95,8 +95,36 @@ namespace KG_Feladat1
             }
 
 
-            
-            
+
+            //feladat4
+
+            Console.Write("Kérem az életkorod és megmondom szavazhat-e: ");
+            int eletkor = int.Parse(Console.ReadLine());
+            if (eletkor >= 18)
+            {
+                Console.WriteLine("Szavazhatsz.");
+            }
+            else
+            {
+                Console.WriteLine("Nem szavazhatsz.");
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

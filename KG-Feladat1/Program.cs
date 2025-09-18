@@ -39,7 +39,64 @@ namespace KG_Feladat1
 
 
             //feladat3
+            Console.Write("Kérek egy számot és megmondom melyik honap(1-12): ");
+            int honap = int.Parse(Console.ReadLine());
+            if(honap == 1)
+            {
+                Console.WriteLine("Január");
+            }
+            else if (honap == 2)
+            {
+                Console.WriteLine("Február");
+            }
+            else if (honap == 3)
+            {
+                Console.WriteLine("Március");
+            }
+            else if (honap == 4)
+            {
+                Console.WriteLine("Április");
+            }
+            else if (honap == 5)
+            {
+                Console.WriteLine("Május");
+            }
+            else if (honap == 6)
+            {
+                Console.WriteLine("Június");
+            }
+            else if (honap == 7)
+            {
+                Console.WriteLine("Július");
+            }
+            else if (honap == 8)
+            {
+                Console.WriteLine("Augusztus");
+            }
+            else if (honap == 9)
+            {
+                Console.WriteLine("Szeptember");
+            }
+            else if (honap == 10)
+            {
+                Console.WriteLine("Október");
+            }
+            else if (honap == 11)
+            {
+                Console.WriteLine("November");
+            }
+            else if (honap == 12)
+            {
+                Console.WriteLine("December");
+            }
+            else
+            {
+                Console.WriteLine("Nincs ilyen honap.");
+            }
 
+
+            
+            
 
 
 

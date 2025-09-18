@@ -9,6 +9,7 @@ namespace KG_Feladat1
     internal class Program
     {
         static void Main(string[] args)
+        //1.feladat
         {
             Console.Write("Kérem a számot: ");
             int szam = int.Parse(Console.ReadLine());
@@ -20,6 +21,34 @@ namespace KG_Feladat1
             {
                 Console.WriteLine("A szám páratlan.");
             }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         }
     }
 }

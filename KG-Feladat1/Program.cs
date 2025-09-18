@@ -110,6 +110,35 @@ namespace KG_Feladat1
             }
 
 
+            //feladat5
+
+            Console.Write("Adja meg egy értékelést (1-5): ");
+            int ertekeles = int.Parse(Console.ReadLine());
+            if(ertekeles == 5)
+            {
+                Console.WriteLine("Jeles");
+            }
+            else if (ertekeles == 4)
+            {
+                Console.WriteLine("Jó");
+            }
+            else if (ertekeles == 3)
+            {
+                Console.WriteLine("Közepes");
+            }
+            else if (ertekeles == 2)
+            {
+                Console.WriteLine("Elégséges");
+            }
+            else if (ertekeles == 1)
+            {
+                Console.WriteLine("Elégtelen");
+            }
+            else
+            {
+                Console.WriteLine("Nincs ilyen értékelés.");
+            }
+
 
 
 

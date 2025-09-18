@@ -23,6 +23,22 @@ namespace KG_Feladat1
             }
 
 
+            //feladat2  
+            if (szam > 0)
+            {
+                Console.WriteLine("A szám pozitív.");
+            }
+            else if (szam < 0)
+            {
+                Console.WriteLine("A szám negatív.");
+            }
+            else
+            {
+                Console.WriteLine("A szám nulla.");
+            }
+
+
+            //feladat3
 
 
 

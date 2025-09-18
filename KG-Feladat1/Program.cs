@@ -140,6 +140,7 @@ namespace KG_Feladat1
             }
 
             //feladat6
+
             int szam1 = 10;
             Console.Write("Találd ki melyik számra gondoltam");
             int tipp = int.Parse(Console.ReadLine());
@@ -153,7 +154,18 @@ namespace KG_Feladat1
             }
 
 
+            //feladat7
 
+            Console.Write("Kérek egy számot és megmondom h hogy egy szám pozitív páros szám-e.: ");
+            int szam2 = int.Parse(Console.ReadLine());
+            if (szam2 > 0 && szam2 % 2 == 0)
+            {
+                Console.WriteLine("A szám pozitív páros szám.");
+            }
+            else
+            {
+                Console.WriteLine("A szám nem pozitív páros szám.");
+            }
 
 
 

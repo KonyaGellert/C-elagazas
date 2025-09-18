@@ -201,7 +201,28 @@ namespace KG_Feladat1
 
 
 
+            //feladat10
 
+            Console.Write("Kérek három számot megmondom melyik a nagyobb.");
+            Console.Write("Kérem az első számot: ");
+            int a = int.Parse(Console.ReadLine());
+            Console.Write("Kérem a második számot: ");
+            int b = int.Parse(Console.ReadLine());
+            Console.Write("Kérem a harmadik számot: ");
+            int c = int.Parse(Console.ReadLine());
+
+            if (a >= b && a >= c)
+            {
+                Console.WriteLine("A legnagyobb szám: " + a);
+            }
+            else if (b >= a && b >= c)
+            {
+                Console.WriteLine("A legnagyobb szám: " + b);
+            }
+            else
+            {
+                Console.WriteLine("A legnagyobb szám: " + c);
+            }
 
 
 

@@ -139,6 +139,18 @@ namespace KG_Feladat1
                 Console.WriteLine("Nincs ilyen értékelés.");
             }
 
+            //feladat6
+            int szam1 = 10;
+            Console.Write("Találd ki melyik számra gondoltam");
+            int tipp = int.Parse(Console.ReadLine());
+            if(tipp == szam1)
+            {
+                Console.WriteLine("Eltaláltad.");
+            }
+            else
+            {
+                Console.WriteLine("Nem nyert :(");
+            }
 
 
 
